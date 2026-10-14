@@ -1,0 +1,111 @@
+# =========================================================================
+# Python & Bytecode
+# =========================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =========================================================================
+# Virtual Environments
+# =========================================================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================================================================
+# Streamlit Configuration & Secrets
+# (.streamlit/config.toml is tracked, sensitive secrets are ignored)
+# =========================================================================
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+.streamlit/cache/
+
+# =========================================================================
+# Data Directories & Heavy Model Artifacts
+# (Track folder structures via .gitkeep, ignore datasets and binaries)
+# =========================================================================
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+data/models/*
+!data/models/.gitkeep
+
+data/reports/*
+!data/reports/.gitkeep
+
+# Ignore standalone heavy data dumps
+*.pkl
+*.joblib
+*.parquet
+*.h5
+*.csv
+*.xlsx
+*.zip
+
+# =========================================================================
+# Testing & Code Quality
+# =========================================================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# =========================================================================
+# Environment Variables & Keys
+# =========================================================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# =========================================================================
+# Jupyter Notebooks
+# =========================================================================
+.ipynb_checkpoints/
+
+# =========================================================================
+# Operating System & IDEs
+# =========================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
